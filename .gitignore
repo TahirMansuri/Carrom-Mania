@@ -1,0 +1,7 @@
+__pycache__/
+android/build/
+*.jks
+*.apk
+*.aab
+.wrangler/
+*.png

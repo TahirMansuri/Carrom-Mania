@@ -1,0 +1,11 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+android
+docs
+*.md
+*.test.js
+app/*.py
+__pycache__
