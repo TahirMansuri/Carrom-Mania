@@ -9,3 +9,4 @@ docs
 *.test.js
 app/*.py
 __pycache__
+server

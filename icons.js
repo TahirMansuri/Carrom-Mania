@@ -18,6 +18,9 @@ const Icons = (() => {
     points: `${coin(9.5, 11, 7, 'b')}${coin(22.5, 11, 7, 'w')}${coin(16, 21.5, 7.5, 'q')}`,
     friends: `<path d="M2.500 27q0-8 7.500-8t7.500 8z" fill="#ff7a3c" ${o}/><circle cx="10" cy="12.500" r="5.300" fill="#d99a63" ${o}/><path d="M4.700 12q0-6 5.300-6t5.300 6q-2.500-3-5.300-3t-5.300 3z" fill="${K}"/><path d="M15 28.500q0-8.500 7.300-8.500t7.300 8.500z" fill="#3b8fd6" ${o}/><circle cx="22.300" cy="13.500" r="5.500" fill="#e8b07c" ${o}/><path d="M16.800 12.500q0-6 5.500-6t5.500 6q-2.500-2.800-5.500-2.800t-5.500 2.800z" fill="${K}"/>`,
     people: `<path d="M4 28q0-10 12-10t12 10z" fill="#1f8a7d" ${o}/><circle cx="16" cy="11" r="7" fill="#e8b07c" ${o}/><path d="M9 10.500q0-8 7-8t7 8q-3-3.500-7-3.500t-7 3.500z" fill="${K}"/>`,
+    globe: `<circle cx="16" cy="16" r="12.500" fill="#3b8fd6" ${o}/><path d="M7 10q5-1 6 3t5 3-1 6-5 4M20 4.500q-1 5 3 6t5 4" fill="none" stroke="#7ddc8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="12.500" fill="none" ${o}/>`,
+    key: `<circle cx="10.500" cy="12" r="7" fill="#ffc23a" ${o}/><circle cx="10.500" cy="12" r="2.500" fill="#fff3d6" ${o}/><path d="M15.500 17L27 28.500l3-3-3-3-2 1.500-2-2 1.500-2L18.500 14z" fill="#ffc23a" ${o}/>`,
+    send: `<path d="M3 15.500L29 4l-6 24-8.500-7z" fill="#4cc07a" ${o}/><path d="M29 4L14.500 21v7l4-4.500" fill="#fff3d6" ${o}/>`,
     tea: `<path d="M7.500 9h17l-2.500 19h-12z" fill="#dff1ee" ${o}/><path d="M9 14h14l-1.700 12.500H10.700z" fill="#c4702a"/><path d="M12.500 6q-2-2 0-4M19 6q-2-2 0-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M7.500 9h17l-2.500 19h-12z" fill="none" ${o}/>`,
     aim: `<circle cx="16" cy="16" r="12.500" fill="#fff3d6" ${o}/><circle cx="16" cy="16" r="8" fill="#e0202f"/><circle cx="16" cy="16" r="3.800" fill="#fff3d6"/><path d="M16 1.500v6M16 24.500v6M1.500 16h6M24.500 16h6" ${o}/>`,
     ustad: crown(16, 16.500, 1.45) + `<circle cx="16" cy="17.500" r="2.400" fill="#e0202f"/><path d="M4.800 27.500h22.400" stroke="#e59a1c" stroke-width="4" stroke-linecap="round"/>`,
@@ -39,5 +42,5 @@ const Icons = (() => {
   const RULES = ['slide', 'back', 'classic', 'points', 'again', 'queen', 'foul'];
   // बोलने के हर मौक़े का इमोजी; एक से ज़्यादा हों तो कोई एक
   const SAY = { start: '☕🌧️😄', pot: '😎🎯💪', nice: '👏😮🔥', queen: '👑😍', foul: '🙈😅', tease: '😂🤭', miss: '😬🤦😅', win: '🏆🥳', lose: '😭🙏' }, pick = k => { const a = [...new Intl.Segmenter().segment(SAY[k])].map(q => q.segment); return a[Math.random() * a.length | 0]; };
-  return { svg, face: s => wrap(FACE[s]), RULES, pick: k => { try { return pick(k); } catch (e) { return '😄'; } }, TOAST: { foul: '🙈', cover: '👑✨', queen: '👑', uncover: '😢', first: '☝️', multi: '🔥', opp: '😬', again: '🎯' } };
+  return { svg, face: s => wrap(FACE[s]), RULES, pick: k => { try { return pick(k); } catch (e) { return '😄'; } }, TOAST: { foul: '🙈', cover: '👑✨', queen: '👑', uncover: '😢', first: '☝️', multi: '🔥', opp: '😬', again: '🎯', met: '🤝' } };
 })();
