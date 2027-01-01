@@ -10,3 +10,4 @@ docs
 app/*.py
 __pycache__
 server
+tools

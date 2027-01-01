@@ -1,0 +1,2 @@
+// चलाएँ: node tricks.test.js  (हर पहेली का रखा हुआ संकेत सच में काम करता है या नहीं)
+const T = require('./tricks.js'), { game, shot, need } = require('./tools/tricks.js'); let bad = 0; T.forEach((t, i) => { const g = game(t.c), r = shot(g, { x: t.h[0], a: t.h[1], p: t.h[2] }), N = need(g), ok = r.good && (t.one ? N.every(k => r.got.includes(k)) : r.got.length > 0); if (!ok) { bad++; console.log('ग़लत', i + 1); } }); console.log(T.length, 'पहेलियाँ,', bad, 'ग़लत'); process.exit(bad ? 1 : 0);
